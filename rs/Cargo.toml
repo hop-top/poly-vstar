@@ -23,3 +23,7 @@ unicode-normalization = "0.1"
 # `default-features = false` drops the `clock` and `oldtime` features;
 # V* resolves datetimes from the input, never from the host clock.
 chrono = { version = "0.4", default-features = false, features = ["std"] }
+
+# Backtraces keep file and line. For a debugger: CARGO_PROFILE_DEV_DEBUG=full
+[profile.dev]
+debug = "line-tables-only"
